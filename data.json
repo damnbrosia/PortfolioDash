@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T15:55:00-05:00",
- "total": 5983.472404,
+ "updated": "2026-12-09T10:15:04-05:00",
+ "total": 5983.166994,
  "start": 6000.0,
  "books": [
   {
    "id": "longterm",
    "label": "Long-term",
-   "value": 1983.3738721007007,
+   "value": 1983.0684621007008,
    "start": 2000.0,
    "cash": 26.261434319780108,
    "holdings": [
@@ -14,8 +14,8 @@
      "symbol": "SPY",
      "name": "SPY",
      "qty": 2.1815,
-     "price": 724.71,
-     "value": 1580.9548650000002
+     "price": 724.57,
+     "value": 1580.6494550000002
     },
     {
      "symbol": "SGOV",
@@ -54,12 +54,12 @@
  "benchmarks": [
   {
    "symbol": "SPY",
-   "value": 1976.1674279091962,
+   "value": 1975.7856704615174,
    "start": 2000
   },
   {
    "symbol": "QQQ",
-   "value": 1968.4419340672653,
+   "value": 1965.0801823220315,
    "start": 2000
   }
  ],
@@ -95,9 +95,17 @@
   {
    "date": "2026-12-08",
    "aggressive": 2000.1,
-   "longterm": 1983.37,
-   "hold_SPY": 1976.17,
-   "hold_QQQ": 1968.44,
+   "longterm": 1977.16,
+   "hold_SPY": 1968.4,
+   "hold_QQQ": 1959.27,
+   "intraday": 2000.0
+  },
+  {
+   "date": "2026-12-09",
+   "aggressive": 2000.1,
+   "longterm": 1983.07,
+   "hold_SPY": 1975.79,
+   "hold_QQQ": 1965.08,
    "intraday": 2000.0
   }
  ],
@@ -121,11 +129,11 @@
  ],
  "widget": {
   "total": "$5,983",
-  "change": "-$16.53 (-0.28%)",
-  "updated": "Dec 8 3:55 PM",
-  "updated_short": "3:55 PM",
+  "change": "-$16.83 (-0.28%)",
+  "updated": "Dec 9 10:15 AM",
+  "updated_short": "10:15 AM",
   "longterm": "$1,983",
-  "longterm_change": "-$16.63 (-0.83%)",
+  "longterm_change": "-$16.93 (-0.85%)",
   "longterm_holds": "SPY 80% \u00b7 T-bills 19%",
   "aggressive": "$2,000",
   "aggressive_change": "+$0.10 (+0.00%)",
