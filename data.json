@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T10:15:03-05:00",
- "total": 5997.3347955,
+ "updated": "2026-12-09T13:06:26-05:00",
+ "total": 5951.748887260801,
  "start": 6000.0,
  "books": [
   {
    "id": "longterm",
    "label": "Long-term",
-   "value": 1988.3742188021022,
+   "value": 1979.0264913021022,
    "start": 2000.0,
    "cash": 26.261434319780108,
    "holdings": [
@@ -14,8 +14,8 @@
      "symbol": "SPY",
      "name": "SPY",
      "qty": 2.1815,
-     "price": 726.985,
-     "value": 1585.9177775000003
+     "price": 722.7,
+     "value": 1576.5700500000003
     },
     {
      "symbol": "SGOV",
@@ -45,29 +45,21 @@
   {
    "id": "intraday",
    "label": "Intraday (TQQQ/SQQQ)",
-   "value": 2008.664981,
+   "value": 1972.4268002608003,
    "start": 2000.0,
-   "cash": 86.93998099999999,
-   "holdings": [
-    {
-     "symbol": "TQQQ",
-     "name": "TQQQ",
-     "qty": 39.0,
-     "price": 49.275,
-     "value": 1921.725
-    }
-   ]
+   "cash": 1972.4268002608003,
+   "holdings": []
   }
  ],
  "benchmarks": [
   {
    "symbol": "SPY",
-   "value": 1982.3709864339762,
+   "value": 1970.6864816960938,
    "start": 2000
   },
   {
    "symbol": "QQQ",
-   "value": 1982.4038039281008,
+   "value": 1970.8648182079744,
    "start": 2000
   }
  ],
@@ -111,21 +103,30 @@
   {
    "date": "2026-12-09",
    "aggressive": 2000.3,
-   "longterm": 1988.37,
-   "hold_SPY": 1982.37,
-   "hold_QQQ": 1982.4,
-   "intraday": 2008.66
+   "longterm": 1979.03,
+   "hold_SPY": 1970.69,
+   "hold_QQQ": 1970.86,
+   "intraday": 1972.43
   }
  ],
  "trades": [
+  {
+   "time": "2026-12-09T13:06:26-05:00",
+   "book": "intraday",
+   "symbol": "TQQQ",
+   "side": "SELL",
+   "qty": 40.4164,
+   "price": 48.370845,
+   "reason": "trailing stop (VWAP/band) hit"
+  },
   {
    "time": "2026-12-09T10:01:07-05:00",
    "book": "intraday",
    "symbol": "TQQQ",
    "side": "BUY",
-   "qty": 39.0,
-   "price": 49.052821,
-   "reason": "QQQ broke above its noise band (653.77 > 652.15)"
+   "qty": 40.4164,
+   "price": 49.053073,
+   "reason": "QQQ broke above its noise band (653.77 > 652.15) [qty corrected from 39.0: partial-fill bug]"
   },
   {
    "time": "2026-12-07T10:15:02-05:00",
@@ -145,19 +146,19 @@
   }
  ],
  "widget": {
-  "total": "$5,997",
-  "change": "-$2.67 (-0.04%)",
-  "updated": "Dec 9 10:15 AM",
-  "updated_short": "10:15 AM",
-  "longterm": "$1,988",
-  "longterm_change": "-$11.63 (-0.58%)",
+  "total": "$5,952",
+  "change": "-$48.25 (-0.80%)",
+  "updated": "Dec 9 1:06 PM",
+  "updated_short": "1:06 PM",
+  "longterm": "$1,979",
+  "longterm_change": "-$20.97 (-1.05%)",
   "longterm_holds": "SPY 80% \u00b7 T-bills 19%",
   "aggressive": "$2,000",
   "aggressive_change": "+$0.30 (+0.01%)",
   "aggressive_holds": "T-bills 99%",
-  "intraday": "$2,009",
-  "intraday_change": "+$8.66 (+0.43%)",
-  "intraday_holds": "TQQQ 96%",
-  "last_trade": "BUY TQQQ Dec 9"
+  "intraday": "$1,972",
+  "intraday_change": "-$27.57 (-1.38%)",
+  "intraday_holds": "cash",
+  "last_trade": "SELL TQQQ Dec 9"
  }
 }
