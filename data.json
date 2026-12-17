@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T15:55:00-05:00",
- "total": 5930.4445768972,
+ "updated": "2026-12-17T10:01:13-05:00",
+ "total": 5957.5190742792,
  "start": 6000.0,
  "books": [
   {
    "id": "longterm",
    "label": "Long-term",
-   "value": 1925.265297014013,
+   "value": 1952.7272841147137,
    "start": 2000.0,
    "cash": 26.261434319780108,
    "holdings": [
@@ -14,22 +14,22 @@
      "symbol": "SPY",
      "name": "SPY",
      "qty": 2.1815,
-     "price": 697.91,
-     "value": 1522.490665
+     "price": 710.49,
+     "value": 1549.9339350000002
     },
     {
      "symbol": "SGOV",
      "name": "SGOV (T-bills, parked cash)",
      "qty": 3.743420140129575,
-     "price": 100.58,
-     "value": 376.51319769423264
+     "price": 100.585,
+     "value": 376.5319147949333
     }
    ]
   },
   {
    "id": "aggressive",
    "label": "Aggressive",
-   "value": 2001.970637985987,
+   "value": 2002.0691698852863,
    "start": 2000.0,
    "cash": 19.902951680219758,
    "holdings": [
@@ -37,29 +37,37 @@
      "symbol": "SGOV",
      "name": "SGOV (T-bills, parked cash)",
      "qty": 19.706379859870424,
-     "price": 100.58,
-     "value": 1982.0676863057672
+     "price": 100.585,
+     "value": 1982.1662182050666
     }
    ]
   },
   {
    "id": "intraday",
    "label": "Intraday (TQQQ/SQQQ)",
-   "value": 2003.2086418972003,
+   "value": 2002.7226202792006,
    "start": 2000.0,
-   "cash": 2003.2086418972003,
-   "holdings": []
+   "cash": 16.72383627920044,
+   "holdings": [
+    {
+     "symbol": "TQQQ",
+     "name": "TQQQ",
+     "qty": 40.3003,
+     "price": 49.28,
+     "value": 1985.9987840000001
+    }
+   ]
   }
  ],
  "benchmarks": [
   {
    "symbol": "SPY",
-   "value": 1903.08814506783,
+   "value": 1937.3917785806802,
    "start": 2000
   },
   {
    "symbol": "QQQ",
-   "value": 1942.335357451126,
+   "value": 1989.4604539879158,
    "start": 2000
   }
  ],
@@ -156,14 +164,31 @@
   },
   {
    "date": "2026-12-16",
-   "aggressive": 2001.97,
-   "longterm": 1925.27,
-   "hold_SPY": 1903.09,
-   "hold_QQQ": 1942.34,
+   "aggressive": 2001.87,
+   "longterm": 1912.05,
+   "hold_SPY": 1886.59,
+   "hold_QQQ": 1924.1,
    "intraday": 2003.21
+  },
+  {
+   "date": "2026-12-17",
+   "longterm": 1952.73,
+   "aggressive": 2002.07,
+   "intraday": 2002.72,
+   "hold_SPY": 1937.39,
+   "hold_QQQ": 1989.46
   }
  ],
  "trades": [
+  {
+   "time": "2026-12-17T10:01:13-05:00",
+   "book": "intraday",
+   "symbol": "TQQQ",
+   "side": "BUY",
+   "qty": 40.3003,
+   "price": 49.29206,
+   "reason": "QQQ broke above its noise band (656.45 > 654.24)"
+  },
   {
    "time": "2026-12-14T13:01:09-05:00",
    "book": "intraday",
@@ -290,19 +315,19 @@
   }
  ],
  "widget": {
-  "total": "$5,930",
-  "change": "-$69.56 (-1.16%)",
-  "updated": "Dec 16 3:55 PM",
-  "updated_short": "3:55 PM",
-  "longterm": "$1,925",
-  "longterm_change": "-$74.73 (-3.74%)",
-  "longterm_holds": "SPY 79% \u00b7 T-bills 20%",
+  "total": "$5,958",
+  "change": "-$42.48 (-0.71%)",
+  "updated": "Dec 17 10:01 AM",
+  "updated_short": "10:01 AM",
+  "longterm": "$1,953",
+  "longterm_change": "-$47.27 (-2.36%)",
+  "longterm_holds": "SPY 79% \u00b7 T-bills 19%",
   "aggressive": "$2,002",
-  "aggressive_change": "+$1.97 (+0.10%)",
+  "aggressive_change": "+$2.07 (+0.10%)",
   "aggressive_holds": "T-bills 99%",
   "intraday": "$2,003",
-  "intraday_change": "+$3.21 (+0.16%)",
-  "intraday_holds": "cash",
-  "last_trade": "SELL SQQQ Dec 14"
+  "intraday_change": "+$2.72 (+0.14%)",
+  "intraday_holds": "TQQQ 99%",
+  "last_trade": "BUY TQQQ Dec 17"
  }
 }
