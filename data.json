@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:15:11-05:00",
+ "updated": "2026-12-26T10:15:02-05:00",
  "total": 6121.271500383201,
  "start": 6000.0,
  "books": [
@@ -229,6 +229,13 @@
    "aggressive": 2004.41,
    "longterm": 2022.82,
    "hold_SPY": 2024.45,
+   "hold_QQQ": 2062.51
+  },
+  {
+   "date": "2026-12-26",
+   "aggressive": 2004.41,
+   "longterm": 2022.82,
+   "hold_SPY": 2024.45,
    "hold_QQQ": 2062.51,
    "intraday": 2094.04
   }
@@ -373,7 +380,7 @@
  "widget": {
   "total": "$6,121",
   "change": "+$121.27 (+2.02%)",
-  "updated": "Dec 25 10:15 AM",
+  "updated": "Dec 26 10:15 AM",
   "updated_short": "10:15 AM",
   "longterm": "$2,023",
   "longterm_change": "+$22.82 (+1.14%)",
