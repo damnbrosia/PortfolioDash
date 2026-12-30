@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T15:55:00-05:00",
- "total": 6112.949051383201,
+ "updated": "2026-12-30T10:15:07-05:00",
+ "total": 6113.4753183832,
  "start": 6000.0,
  "books": [
   {
    "id": "longterm",
    "label": "Long-term",
-   "value": 2014.1049251873883,
+   "value": 2014.3355964894902,
    "start": 2000.0,
    "cash": 32.609902319780105,
    "holdings": [
@@ -14,22 +14,22 @@
      "symbol": "SPY",
      "name": "SPY",
      "qty": 2.1815,
-     "price": 736.05,
-     "value": 1605.6930750000001
+     "price": 736.13,
+     "value": 1605.8675950000002
     },
     {
      "symbol": "SGOV",
      "name": "SGOV (T-bills, parked cash)",
      "qty": 3.743420140129575,
-     "price": 100.39,
-     "value": 375.801947867608
+     "price": 100.405,
+     "value": 375.85809916971
     }
    ]
   },
   {
    "id": "aggressive",
    "label": "Aggressive",
-   "value": 2004.8083568126115,
+   "value": 2005.1039525105095,
    "start": 2000.0,
    "cash": 26.48488268021976,
    "holdings": [
@@ -37,8 +37,8 @@
      "symbol": "SGOV",
      "name": "SGOV (T-bills, parked cash)",
      "qty": 19.706379859870424,
-     "price": 100.39,
-     "value": 1978.3234741323918
+     "price": 100.405,
+     "value": 1978.6190698302898
     }
    ]
   },
@@ -54,12 +54,12 @@
  "benchmarks": [
   {
    "symbol": "SPY",
-   "value": 2013.462403708501,
+   "value": 2013.6805508214602,
    "start": 2000
   },
   {
    "symbol": "QQQ",
-   "value": 2044.568953768342,
+   "value": 2051.0804548964975,
    "start": 2000
   }
  ],
@@ -256,9 +256,17 @@
   {
    "date": "2026-12-29",
    "aggressive": 2004.81,
-   "longterm": 2014.1,
-   "hold_SPY": 2013.46,
-   "hold_QQQ": 2044.57,
+   "longterm": 2016.05,
+   "hold_SPY": 2015.89,
+   "hold_QQQ": 2055.88,
+   "intraday": 2094.04
+  },
+  {
+   "date": "2026-12-30",
+   "aggressive": 2005.1,
+   "longterm": 2014.34,
+   "hold_SPY": 2013.68,
+   "hold_QQQ": 2051.08,
    "intraday": 2094.04
   }
  ],
@@ -401,14 +409,14 @@
  ],
  "widget": {
   "total": "$6,113",
-  "change": "+$112.95 (+1.88%)",
-  "updated": "Dec 29 3:55 PM",
-  "updated_short": "3:55 PM",
+  "change": "+$113.48 (+1.89%)",
+  "updated": "Dec 30 10:15 AM",
+  "updated_short": "10:15 AM",
   "longterm": "$2,014",
-  "longterm_change": "+$14.10 (+0.71%)",
+  "longterm_change": "+$14.34 (+0.72%)",
   "longterm_holds": "SPY 80% \u00b7 T-bills 19%",
   "aggressive": "$2,005",
-  "aggressive_change": "+$4.81 (+0.24%)",
+  "aggressive_change": "+$5.10 (+0.26%)",
   "aggressive_holds": "T-bills 99%",
   "intraday": "$2,094",
   "intraday_change": "+$94.04 (+4.70%)",
