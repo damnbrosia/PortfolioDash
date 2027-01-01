@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T15:55:00-05:00",
- "total": 6057.780305780001,
+ "updated": "2027-01-01T10:15:26-05:00",
+ "total": 6054.671981192001,
  "start": 6000.0,
  "books": [
   {
    "id": "longterm",
    "label": "Long-term",
-   "value": 1986.2037995971973,
+   "value": 1984.327709597197,
    "start": 2000.0,
    "cash": 32.609902319780105,
    "holdings": [
@@ -14,8 +14,8 @@
      "symbol": "SPY",
      "name": "SPY",
      "qty": 2.1815,
-     "price": 723.14,
-     "value": 1577.5299100000002
+     "price": 722.28,
+     "value": 1575.65382
     },
     {
      "symbol": "SGOV",
@@ -29,9 +29,9 @@
   {
    "id": "aggressive",
    "label": "Aggressive",
-   "value": 1993.2381082508025,
+   "value": 1992.0058736628025,
    "start": 2000.0,
-   "cash": 19.81269752821987,
+   "cash": 9.43006134021987,
    "holdings": [
     {
      "symbol": "SGOV",
@@ -43,9 +43,9 @@
     {
      "symbol": "BTC/USD",
      "name": "BTC/USD",
-     "qty": 0.009956,
-     "price": 49100.0,
-     "value": 488.83959999999996
+     "qty": 0.010168,
+     "price": 48976.2,
+     "value": 497.99000159999997
     }
    ]
   },
@@ -61,12 +61,12 @@
  "benchmarks": [
   {
    "symbol": "SPY",
-   "value": 1978.2589133546935,
+   "value": 1975.913831890381,
    "start": 2000
   },
   {
    "symbol": "QQQ",
-   "value": 2010.118569892636,
+   "value": 2008.5134091494162,
    "start": 2000
   }
  ],
@@ -278,14 +278,30 @@
   },
   {
    "date": "2026-12-31",
-   "aggressive": 1993.24,
-   "longterm": 1986.2,
-   "hold_SPY": 1978.26,
-   "hold_QQQ": 2010.12,
+   "aggressive": 2004.95,
+   "longterm": 1993.65,
+   "hold_SPY": 1987.8,
+   "hold_QQQ": 2020.02,
+   "intraday": 2078.34
+  },
+  {
+   "date": "2027-01-01",
+   "aggressive": 1992.01,
+   "longterm": 1984.33,
+   "hold_SPY": 1975.91,
+   "hold_QQQ": 2008.51,
    "intraday": 2078.34
   }
  ],
  "trades": [
+  {
+   "time": "2027-01-01T10:15:07-05:00",
+   "book": "aggressive/longterm",
+   "symbol": "BTC/USD",
+   "side": "BUY",
+   "qty": 0.000212,
+   "price": 48974.699
+  },
   {
    "time": "2026-12-31T15:31:07-05:00",
    "book": "intraday",
@@ -409,31 +425,22 @@
    "qty": 40.9196,
    "price": 48.736334,
    "reason": "QQQ broke below its noise band (634.42 < 636.38)"
-  },
-  {
-   "time": "2026-12-14T11:01:08-05:00",
-   "book": "intraday",
-   "symbol": "TQQQ",
-   "side": "SELL",
-   "qty": 42.604,
-   "price": 46.884836,
-   "reason": "trailing stop (VWAP/band) hit"
   }
  ],
  "widget": {
-  "total": "$6,058",
-  "change": "+$57.78 (+0.96%)",
-  "updated": "Dec 31 3:55 PM",
-  "updated_short": "3:55 PM",
-  "longterm": "$1,986",
-  "longterm_change": "-$13.80 (-0.69%)",
+  "total": "$6,055",
+  "change": "+$54.67 (+0.91%)",
+  "updated": "Jan 1 10:15 AM",
+  "updated_short": "10:15 AM",
+  "longterm": "$1,984",
+  "longterm_change": "-$15.67 (-0.78%)",
   "longterm_holds": "SPY 79% \u00b7 T-bills 19%",
-  "aggressive": "$1,993",
-  "aggressive_change": "-$6.76 (-0.34%)",
-  "aggressive_holds": "T-bills 74% \u00b7 BTC/USD 25%",
+  "aggressive": "$1,992",
+  "aggressive_change": "-$7.99 (-0.40%)",
+  "aggressive_holds": "T-bills 75% \u00b7 BTC/USD 25%",
   "intraday": "$2,078",
   "intraday_change": "+$78.34 (+3.92%)",
   "intraday_holds": "cash",
-  "last_trade": "SELL SQQQ Dec 31"
+  "last_trade": "BUY BTC/USD Jan 1"
  }
 }
